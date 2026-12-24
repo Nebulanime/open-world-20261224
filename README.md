@@ -1,8 +1,8 @@
 # SALTROAD VALE — an open world in one salt valley
 
 [![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![rank](https://make.fun/badge/Nebulanime/open-world-20261224/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![reward](https://make.fun/badge/Nebulanime/open-world-20261224/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Nebulanime/open-world-20261224/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Nebulanime/open-world-20261224/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
 
 A complete open-world game in a single coastal salt valley: **6 districts**
 (Saltmarsh Town, Ember Terraces, Pinewatch, Glass Dunes, Tidepool Port,
